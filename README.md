@@ -46,6 +46,7 @@ Prebuilt statically linked MUSL binaries are available in `dist/`:
 
 - `bofh-api-linux-amd64`
 - `bofh-api-linux-arm64`
+- `bofh-api-windows-amd64.exe`
 
 Run a binary on Linux:
 
